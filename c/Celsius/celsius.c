@@ -16,7 +16,7 @@ int main()
     printf("-------\t----------\n");
     
     for (celsius = LOWER; celsius <= UPPER; celsius = celsius + STEP) {
-        printf("%5d\t%10.1f\n", celsius, (9.0/5.0)*celsius + 32);
+        printf("%5d\t%7.1f\n", celsius, (9.0/5.0)*celsius + 32);
     }
     printf("\n");
     return 0;
