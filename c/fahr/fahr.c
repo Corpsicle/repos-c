@@ -10,13 +10,14 @@ int main()
 {
     int fahr;
 
-    printf("Fahrenheit-Celsius Table\n");
-    printf("-------------------------\n");
-    printf("Fahrenheit Celsius\n");
-    printf("------------------\n");
+    printf("\nFahrenheit-Celsius Table\n");
+    printf("-------------------------\n\n");
+    printf("Fahrenheit\tCelsius\n");
+    printf("----------\t-------\n");
     
     for (fahr = LOWER; fahr <= UPPER; fahr = fahr + STEP) {
-        printf("%5d %12.1f\n", fahr, (5.0/9.0)*(fahr-32));
+        printf("%6d\t%14.1f\n", fahr, (5.0/9.0)*(fahr-32));
     }
+    printf("\n");
     return 0;
 }
